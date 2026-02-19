@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Patryk 
 
-🎓 R&D Engineer | MSc in Infotronics | Electrical Engineering background  | Beginner Java Developer
+🎓 R&D Engineer | MSc in Infotronics | Electrical Engineering background  | Java Developer beginner
 
 I specialize in hardware development, testing, and validation within telecommunications and electronic systems. 
 My experience includes working with analog and digital circuits, electronic components, PLC implementations, and network technologies. 
